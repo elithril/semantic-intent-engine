@@ -1,0 +1,2346 @@
+{
+  "products": [
+    {
+      "id": "acrylic_panel_2x2",
+      "labels": {
+        "name": "Acrylic Block 2x2",
+        "shortName": "2x2",
+        "size": ""
+      },
+      "price": {
+        "currency": "USD",
+        "tiers": [
+          {
+            "from": 1,
+            "unitPrice": 12.99
+          }
+        ]
+      },
+      "specs": {
+        "size": {
+          "min": 2.0,
+          "max": 2.0
+        },
+        "dpi": {
+          "minDpi": 130,
+          "maxDpi": 300
+        },
+        "supportedOrientations": [
+          "portrait",
+          "landscape"
+        ],
+        "editMode": "SIMPLE",
+        "pageCount": 1,
+        "bleedSize": 0.078
+      }
+    },
+    {
+      "id": "adhesive_banner_2x6",
+      "labels": {
+        "name": "Adhesive Banner 2x6",
+        "shortName": "2x6"
+      },
+      "price": {
+        "currency": "USD",
+        "tiers": [
+          {
+            "from": 1,
+            "unitPrice": 69.99
+          }
+        ]
+      },
+      "specs": {
+        "size": {
+          "min": 24.0,
+          "max": 72.0
+        },
+        "dpi": {
+          "minDpi": 72,
+          "maxDpi": 150
+        },
+        "supportedOrientations": [
+          "portrait",
+          "landscape"
+        ],
+        "editMode": "ADVANCED",
+        "pageCount": 1,
+        "bleedSize": 0.25
+      }
+    },
+    {
+      "id": "adhesive_banner_2x8",
+      "labels": {
+        "name": "Adhesive Banner 2x8",
+        "shortName": "2x8"
+      },
+      "price": {
+        "currency": "USD",
+        "tiers": [
+          {
+            "from": 1,
+            "unitPrice": 89.99
+          }
+        ]
+      },
+      "specs": {
+        "size": {
+          "min": 24.0,
+          "max": 96.0
+        },
+        "dpi": {
+          "minDpi": 72,
+          "maxDpi": 150
+        },
+        "supportedOrientations": [
+          "portrait",
+          "landscape"
+        ],
+        "editMode": "ADVANCED",
+        "pageCount": 1,
+        "bleedSize": 0.25
+      }
+    },
+    {
+      "id": "adhesive_poster_11x14",
+      "labels": {
+        "name": "Adhesive Poster 11x14",
+        "shortName": "11x14"
+      },
+      "price": {
+        "currency": "USD",
+        "tiers": [
+          {
+            "from": 1,
+            "unitPrice": 24.99
+          }
+        ]
+      },
+      "specs": {
+        "size": {
+          "min": 11.0,
+          "max": 14.0
+        },
+        "dpi": {
+          "minDpi": 130,
+          "maxDpi": 300
+        },
+        "supportedOrientations": [
+          "portrait",
+          "landscape"
+        ],
+        "editMode": "SIMPLE",
+        "pageCount": 1,
+        "bleedSize": 0.0,
+        "variantInfo": {
+          "id": "poster",
+          "type": "posterAdhesiveStandard"
+        }
+      }
+    },
+    {
+      "id": "adhesive_poster_16x20",
+      "labels": {
+        "name": "Adhesive Poster 16x20",
+        "shortName": "16x20"
+      },
+      "price": {
+        "currency": "USD",
+        "tiers": [
+          {
+            "from": 1,
+            "unitPrice": 34.99
+          }
+        ]
+      },
+      "specs": {
+        "size": {
+          "min": 16.0,
+          "max": 20.0
+        },
+        "dpi": {
+          "minDpi": 120,
+          "maxDpi": 250
+        },
+        "supportedOrientations": [
+          "portrait",
+          "landscape"
+        ],
+        "editMode": "SIMPLE",
+        "pageCount": 1,
+        "bleedSize": 0.0,
+        "variantInfo": {
+          "id": "poster",
+          "type": "posterAdhesiveStandard"
+        }
+      }
+    },
+    {
+      "id": "adhesive_poster_20x30",
+      "labels": {
+        "name": "Adhesive Poster 20x30",
+        "shortName": "20x30"
+      },
+      "price": {
+        "currency": "USD",
+        "tiers": [
+          {
+            "from": 1,
+            "unitPrice": 44.99
+          }
+        ]
+      },
+      "specs": {
+        "size": {
+          "min": 20.0,
+          "max": 30.0
+        },
+        "dpi": {
+          "minDpi": 80,
+          "maxDpi": 175
+        },
+        "supportedOrientations": [
+          "portrait",
+          "landscape"
+        ],
+        "editMode": "SIMPLE",
+        "pageCount": 1,
+        "bleedSize": 0.0,
+        "variantInfo": {
+          "id": "poster",
+          "type": "posterAdhesiveStandard"
+        }
+      }
+    },
+    {
+      "id": "adhesive_poster_24x36",
+      "labels": {
+        "name": "Adhesive Poster 24x36",
+        "shortName": "24x36"
+      },
+      "price": {
+        "currency": "USD",
+        "tiers": [
+          {
+            "from": 1,
+            "unitPrice": 54.99
+          }
+        ]
+      },
+      "specs": {
+        "size": {
+          "min": 24.0,
+          "max": 36.0
+        },
+        "dpi": {
+          "minDpi": 72,
+          "maxDpi": 150
+        },
+        "supportedOrientations": [
+          "portrait",
+          "landscape"
+        ],
+        "augmentedReality": {
+          "enabled": false
+        },
+        "editMode": "SIMPLE",
+        "pageCount": 1,
+        "bleedSize": 0.25,
+        "variantInfo": {
+          "id": "poster",
+          "type": "posterAdhesiveStandard"
+        }
+      }
+    },
+    {
+      "id": "bamboo_panel_8x10",
+      "labels": {
+        "name": "Bamboo Panel 8x10",
+        "shortName": "Bamboo 8x10",
+        "size": ""
+      },
+      "price": {
+        "currency": "USD",
+        "tiers": [
+          {
+            "from": 1,
+            "unitPrice": 54.99
+          }
+        ]
+      },
+      "specs": {
+        "size": {
+          "min": 8.0,
+          "max": 10.0
+        },
+        "dpi": {
+          "minDpi": 130,
+          "maxDpi": 300
+        },
+        "supportedOrientations": [
+          "portrait",
+          "landscape"
+        ],
+        "editMode": "SIMPLE",
+        "pageCount": 1,
+        "bleedSize": 0.098
+      }
+    },
+    {
+      "id": "banner_2x6",
+      "labels": {
+        "name": "Banner 2x6",
+        "shortName": "2x6"
+      },
+      "price": {
+        "currency": "USD",
+        "tiers": [
+          {
+            "from": 1,
+            "unitPrice": 44.99
+          }
+        ]
+      },
+      "specs": {
+        "size": {
+          "min": 24.0,
+          "max": 72.0
+        },
+        "dpi": {
+          "minDpi": 72,
+          "maxDpi": 150
+        },
+        "supportedOrientations": [
+          "portrait",
+          "landscape"
+        ],
+        "editMode": "ADVANCED",
+        "pageCount": 1,
+        "bleedSize": 0.25
+      }
+    },
+    {
+      "id": "banner_2x8",
+      "labels": {
+        "name": "Banner 2x8",
+        "shortName": "2x8"
+      },
+      "price": {
+        "currency": "USD",
+        "tiers": [
+          {
+            "from": 1,
+            "unitPrice": 54.99
+          }
+        ]
+      },
+      "specs": {
+        "size": {
+          "min": 24.0,
+          "max": 96.0
+        },
+        "dpi": {
+          "minDpi": 72,
+          "maxDpi": 150
+        },
+        "supportedOrientations": [
+          "portrait",
+          "landscape"
+        ],
+        "editMode": "ADVANCED",
+        "pageCount": 1,
+        "bleedSize": 0.25
+      }
+    },
+    {
+      "id": "board_print_11x14",
+      "labels": {
+        "name": "Board Print 11x14",
+        "shortName": "11x14"
+      },
+      "price": {
+        "currency": "USD",
+        "tiers": [
+          {
+            "from": 1,
+            "unitPrice": 24.99
+          }
+        ]
+      },
+      "specs": {
+        "size": {
+          "min": 11.0,
+          "max": 14.0
+        },
+        "dpi": {
+          "minDpi": 130,
+          "maxDpi": 300
+        },
+        "supportedOrientations": [
+          "portrait",
+          "landscape"
+        ],
+        "editMode": "SIMPLE",
+        "pageCount": 1,
+        "bleedSize": 0.0
+      }
+    },
+    {
+      "id": "board_print_16x20",
+      "labels": {
+        "name": "Board Print 16x20",
+        "shortName": "16x20",
+        "size": ""
+      },
+      "price": {
+        "currency": "USD",
+        "tiers": [
+          {
+            "from": 1,
+            "unitPrice": 34.99
+          }
+        ]
+      },
+      "specs": {
+        "size": {
+          "min": 16.0,
+          "max": 20.0
+        },
+        "dpi": {
+          "minDpi": 120,
+          "maxDpi": 250
+        },
+        "supportedOrientations": [
+          "portrait",
+          "landscape"
+        ],
+        "editMode": "SIMPLE",
+        "pageCount": 1,
+        "bleedSize": 0.0
+      }
+    },
+    {
+      "id": "board_print_20x30",
+      "labels": {
+        "name": "Board Print 20x30",
+        "shortName": "20x30"
+      },
+      "price": {
+        "currency": "USD",
+        "tiers": [
+          {
+            "from": 1,
+            "unitPrice": 44.99
+          }
+        ]
+      },
+      "specs": {
+        "size": {
+          "min": 20.0,
+          "max": 30.0
+        },
+        "dpi": {
+          "minDpi": 80,
+          "maxDpi": 175
+        },
+        "supportedOrientations": [
+          "portrait",
+          "landscape"
+        ],
+        "editMode": "SIMPLE",
+        "pageCount": 1,
+        "bleedSize": 0.0
+      }
+    },
+    {
+      "id": "canvas_11x14",
+      "labels": {
+        "name": "Canvas 11x14",
+        "shortName": "11x14",
+        "size": ""
+      },
+      "price": {
+        "currency": "USD",
+        "tiers": [
+          {
+            "from": 1,
+            "unitPrice": 69.99
+          }
+        ]
+      },
+      "specs": {
+        "size": {
+          "min": 11.0,
+          "max": 14.0
+        },
+        "borders": {
+          "inner": {
+            "minStart": 0.0,
+            "minEnd": 0.0,
+            "maxStart": 0.0,
+            "maxEnd": 0.0
+          },
+          "outer": {
+            "minStart": 1.75,
+            "minEnd": 1.75,
+            "maxStart": 1.75,
+            "maxEnd": 1.75
+          }
+        },
+        "dpi": {
+          "minDpi": 130,
+          "maxDpi": 300
+        },
+        "supportedOrientations": [
+          "portrait",
+          "landscape"
+        ],
+        "editMode": "SIMPLE",
+        "pageCount": 1,
+        "bleedSize": 0.0
+      },
+      "relatedSquareProductId": "canvas_12x12"
+    },
+    {
+      "id": "canvas_12x12",
+      "labels": {
+        "name": "Canvas 12x12",
+        "shortName": "12x12",
+        "size": ""
+      },
+      "price": {
+        "currency": "USD",
+        "tiers": [
+          {
+            "from": 1,
+            "unitPrice": 69.99
+          }
+        ]
+      },
+      "specs": {
+        "size": {
+          "min": 12.0,
+          "max": 12.0
+        },
+        "borders": {
+          "inner": {
+            "minStart": 0.0,
+            "minEnd": 0.0,
+            "maxStart": 0.0,
+            "maxEnd": 0.0
+          },
+          "outer": {
+            "minStart": 1.75,
+            "minEnd": 1.75,
+            "maxStart": 1.75,
+            "maxEnd": 1.75
+          }
+        },
+        "dpi": {
+          "minDpi": 130,
+          "maxDpi": 300
+        },
+        "supportedOrientations": [
+          "portrait",
+          "landscape"
+        ],
+        "editMode": "SIMPLE",
+        "pageCount": 1,
+        "bleedSize": 0.0
+      }
+    },
+    {
+      "id": "canvas_16x20",
+      "labels": {
+        "name": "Canvas 16x20",
+        "shortName": "16x20",
+        "size": ""
+      },
+      "price": {
+        "currency": "USD",
+        "tiers": [
+          {
+            "from": 1,
+            "unitPrice": 119.99
+          }
+        ]
+      },
+      "specs": {
+        "size": {
+          "min": 16.0,
+          "max": 20.0
+        },
+        "borders": {
+          "inner": {
+            "minStart": 0.0,
+            "minEnd": 0.0,
+            "maxStart": 0.0,
+            "maxEnd": 0.0
+          },
+          "outer": {
+            "minStart": 1.75,
+            "minEnd": 1.75,
+            "maxStart": 1.75,
+            "maxEnd": 1.75
+          }
+        },
+        "dpi": {
+          "minDpi": 96,
+          "maxDpi": 200
+        },
+        "supportedOrientations": [
+          "portrait",
+          "landscape"
+        ],
+        "editMode": "SIMPLE",
+        "pageCount": 1,
+        "bleedSize": 0.0
+      }
+    },
+    {
+      "id": "canvas_8x10",
+      "labels": {
+        "name": "Canvas 8x10",
+        "shortName": "8x10",
+        "size": ""
+      },
+      "price": {
+        "currency": "USD",
+        "tiers": [
+          {
+            "from": 1,
+            "unitPrice": 54.99
+          }
+        ]
+      },
+      "specs": {
+        "size": {
+          "min": 8.0,
+          "max": 10.0
+        },
+        "borders": {
+          "inner": {
+            "minStart": 0.0,
+            "minEnd": 0.0,
+            "maxStart": 0.0,
+            "maxEnd": 0.0
+          },
+          "outer": {
+            "minStart": 1.75,
+            "minEnd": 1.75,
+            "maxStart": 1.75,
+            "maxEnd": 1.75
+          }
+        },
+        "dpi": {
+          "minDpi": 130,
+          "maxDpi": 300
+        },
+        "supportedOrientations": [
+          "portrait",
+          "landscape"
+        ],
+        "editMode": "SIMPLE",
+        "pageCount": 1,
+        "bleedSize": 0.0
+      },
+      "relatedSquareProductId": "canvas_12x12"
+    },
+    {
+      "id": "doublesided_premium_flat_card_5x7_bundle_10",
+      "labels": {
+        "name": "Double-sided Card (10 cards)",
+        "shortName": "5x7",
+        "size": ""
+      },
+      "price": {
+        "currency": "USD",
+        "tiers": [
+          {
+            "from": 1,
+            "unitPrice": 39.99
+          }
+        ]
+      },
+      "specs": {
+        "size": {
+          "min": 5.0,
+          "max": 7.0
+        },
+        "dpi": {
+          "minDpi": 150,
+          "maxDpi": 300
+        },
+        "supportedOrientations": [
+          "landscape",
+          "portrait"
+        ],
+        "editMode": "ADVANCED",
+        "pageCount": 2,
+        "bleedSize": 0.0,
+        "variantInfo": {
+          "id": "card",
+          "type": "doubleSidedPremium",
+          "bundle": 10
+        }
+      }
+    },
+    {
+      "id": "doublesided_premium_flat_card_5x7_bundle_2",
+      "labels": {
+        "name": "Double-sided Card (2 cards)",
+        "shortName": "5x7",
+        "size": ""
+      },
+      "price": {
+        "currency": "USD",
+        "tiers": [
+          {
+            "from": 1,
+            "unitPrice": 11.99
+          }
+        ]
+      },
+      "specs": {
+        "size": {
+          "min": 5.0,
+          "max": 7.0
+        },
+        "dpi": {
+          "minDpi": 150,
+          "maxDpi": 300
+        },
+        "supportedOrientations": [
+          "landscape",
+          "portrait"
+        ],
+        "editMode": "ADVANCED",
+        "pageCount": 2,
+        "bleedSize": 0.0,
+        "variantInfo": {
+          "id": "card",
+          "type": "doubleSidedPremium",
+          "bundle": 2
+        }
+      }
+    },
+    {
+      "id": "doublesided_premium_flat_card_5x7_bundle_20",
+      "labels": {
+        "name": "Double-sided Card (20 cards)",
+        "shortName": "5x7",
+        "size": ""
+      },
+      "price": {
+        "currency": "USD",
+        "tiers": [
+          {
+            "from": 1,
+            "unitPrice": 69.99
+          }
+        ]
+      },
+      "specs": {
+        "size": {
+          "min": 5.0,
+          "max": 7.0
+        },
+        "dpi": {
+          "minDpi": 150,
+          "maxDpi": 300
+        },
+        "supportedOrientations": [
+          "landscape",
+          "portrait"
+        ],
+        "editMode": "ADVANCED",
+        "pageCount": 2,
+        "bleedSize": 0.0,
+        "variantInfo": {
+          "id": "card",
+          "type": "doubleSidedPremium",
+          "bundle": 20
+        }
+      }
+    },
+    {
+      "id": "doublesided_premium_flat_card_5x7_bundle_6",
+      "labels": {
+        "name": "Double-sided Card (6 cards)",
+        "shortName": "5x7",
+        "size": ""
+      },
+      "price": {
+        "currency": "USD",
+        "tiers": [
+          {
+            "from": 1,
+            "unitPrice": 29.99
+          }
+        ]
+      },
+      "specs": {
+        "size": {
+          "min": 5.0,
+          "max": 7.0
+        },
+        "dpi": {
+          "minDpi": 150,
+          "maxDpi": 300
+        },
+        "supportedOrientations": [
+          "landscape",
+          "portrait"
+        ],
+        "editMode": "ADVANCED",
+        "pageCount": 2,
+        "bleedSize": 0.0,
+        "variantInfo": {
+          "id": "card",
+          "type": "doubleSidedPremium",
+          "bundle": 6
+        }
+      }
+    },
+    {
+      "id": "doublesided_standard_flat_card_5x7_bundle_10",
+      "labels": {
+        "name": "Double-sided Card (10 cards)",
+        "shortName": "5x7",
+        "size": ""
+      },
+      "price": {
+        "currency": "USD",
+        "tiers": [
+          {
+            "from": 1,
+            "unitPrice": 29.99
+          }
+        ]
+      },
+      "specs": {
+        "size": {
+          "min": 5.0,
+          "max": 7.0
+        },
+        "dpi": {
+          "minDpi": 150,
+          "maxDpi": 300
+        },
+        "supportedOrientations": [
+          "landscape",
+          "portrait"
+        ],
+        "editMode": "ADVANCED",
+        "pageCount": 2,
+        "bleedSize": 0.0,
+        "variantInfo": {
+          "id": "card",
+          "type": "doubleSidedStandard",
+          "bundle": 10
+        }
+      }
+    },
+    {
+      "id": "doublesided_standard_flat_card_5x7_bundle_2",
+      "labels": {
+        "name": "Double-sided Card (2 cards)",
+        "shortName": "5x7",
+        "size": ""
+      },
+      "price": {
+        "currency": "USD",
+        "tiers": [
+          {
+            "from": 1,
+            "unitPrice": 9.99
+          }
+        ]
+      },
+      "specs": {
+        "size": {
+          "min": 5.0,
+          "max": 7.0
+        },
+        "dpi": {
+          "minDpi": 150,
+          "maxDpi": 300
+        },
+        "supportedOrientations": [
+          "landscape",
+          "portrait"
+        ],
+        "editMode": "ADVANCED",
+        "pageCount": 2,
+        "bleedSize": 0.0,
+        "variantInfo": {
+          "id": "card",
+          "type": "doubleSidedStandard",
+          "bundle": 2
+        }
+      }
+    },
+    {
+      "id": "doublesided_standard_flat_card_5x7_bundle_20",
+      "labels": {
+        "name": "Double-sided Card (20 cards)",
+        "shortName": "5x7",
+        "size": ""
+      },
+      "price": {
+        "currency": "USD",
+        "tiers": [
+          {
+            "from": 1,
+            "unitPrice": 44.99
+          }
+        ]
+      },
+      "specs": {
+        "size": {
+          "min": 5.0,
+          "max": 7.0
+        },
+        "dpi": {
+          "minDpi": 150,
+          "maxDpi": 300
+        },
+        "supportedOrientations": [
+          "landscape",
+          "portrait"
+        ],
+        "editMode": "ADVANCED",
+        "pageCount": 2,
+        "bleedSize": 0.0,
+        "variantInfo": {
+          "id": "card",
+          "type": "doubleSidedStandard",
+          "bundle": 20
+        }
+      }
+    },
+    {
+      "id": "doublesided_standard_flat_card_5x7_bundle_6",
+      "labels": {
+        "name": "Double-sided Card (6 cards)",
+        "shortName": "5x7",
+        "size": ""
+      },
+      "price": {
+        "currency": "USD",
+        "tiers": [
+          {
+            "from": 1,
+            "unitPrice": 24.99
+          }
+        ]
+      },
+      "specs": {
+        "size": {
+          "min": 5.0,
+          "max": 7.0
+        },
+        "dpi": {
+          "minDpi": 150,
+          "maxDpi": 300
+        },
+        "supportedOrientations": [
+          "landscape",
+          "portrait"
+        ],
+        "editMode": "ADVANCED",
+        "pageCount": 2,
+        "bleedSize": 0.0,
+        "variantInfo": {
+          "id": "card",
+          "type": "doubleSidedStandard",
+          "bundle": 6
+        }
+      }
+    },
+    {
+      "id": "folded_premium_card_5x7",
+      "labels": {
+        "name": "Folded Premium Card",
+        "shortName": "folded_5x7",
+        "size": ""
+      },
+      "price": {
+        "currency": "USD",
+        "tiers": [
+          {
+            "from": 1,
+            "unitPrice": 6.49
+          }
+        ]
+      },
+      "specs": {
+        "size": {
+          "min": 5.0,
+          "max": 7.0
+        },
+        "dpi": {
+          "minDpi": 130,
+          "maxDpi": 300
+        },
+        "supportedOrientations": [
+          "landscape",
+          "portrait"
+        ],
+        "editMode": "ADVANCED",
+        "pageCount": 4,
+        "bleedSize": 0.0,
+        "variantInfo": {
+          "id": "card",
+          "type": "foldedPremium"
+        }
+      }
+    },
+    {
+      "id": "folded_standard_card_5x7",
+      "labels": {
+        "name": "Folded Card",
+        "shortName": "folded_5x7",
+        "size": ""
+      },
+      "price": {
+        "currency": "USD",
+        "tiers": [
+          {
+            "from": 1,
+            "unitPrice": 4.99
+          }
+        ]
+      },
+      "specs": {
+        "size": {
+          "min": 5.0,
+          "max": 7.0
+        },
+        "dpi": {
+          "minDpi": 130,
+          "maxDpi": 300
+        },
+        "supportedOrientations": [
+          "landscape",
+          "portrait"
+        ],
+        "editMode": "ADVANCED",
+        "pageCount": 4,
+        "bleedSize": 0.0,
+        "variantInfo": {
+          "id": "card",
+          "type": "foldedStandard"
+        }
+      }
+    },
+    {
+      "id": "framed_canvas_11x14",
+      "labels": {
+        "name": "Framed Canvas 11x14",
+        "shortName": "11x14",
+        "size": ""
+      },
+      "price": {
+        "currency": "USD",
+        "tiers": [
+          {
+            "from": 1,
+            "unitPrice": 99.99
+          }
+        ]
+      },
+      "specs": {
+        "size": {
+          "min": 11.0,
+          "max": 14.0
+        },
+        "borders": {
+          "inner": {
+            "minStart": 0.0,
+            "minEnd": 0.0,
+            "maxStart": 0.0,
+            "maxEnd": 0.0
+          },
+          "outer": {
+            "minStart": 1.75,
+            "minEnd": 1.75,
+            "maxStart": 1.75,
+            "maxEnd": 1.75
+          }
+        },
+        "dpi": {
+          "minDpi": 130,
+          "maxDpi": 300
+        },
+        "supportedOrientations": [
+          "portrait",
+          "landscape"
+        ],
+        "editMode": "SIMPLE",
+        "pageCount": 1,
+        "bleedSize": 0.0
+      },
+      "relatedSquareProductId": "framed_canvas_12x12"
+    },
+    {
+      "id": "framed_canvas_12x12",
+      "labels": {
+        "name": "Framed Canvas 12x12",
+        "shortName": "12x12",
+        "size": ""
+      },
+      "price": {
+        "currency": "USD",
+        "tiers": [
+          {
+            "from": 1,
+            "unitPrice": 99.99
+          }
+        ]
+      },
+      "specs": {
+        "size": {
+          "min": 12.0,
+          "max": 12.0
+        },
+        "borders": {
+          "inner": {
+            "minStart": 0.0,
+            "minEnd": 0.0,
+            "maxStart": 0.0,
+            "maxEnd": 0.0
+          },
+          "outer": {
+            "minStart": 1.75,
+            "minEnd": 1.75,
+            "maxStart": 1.75,
+            "maxEnd": 1.75
+          }
+        },
+        "dpi": {
+          "minDpi": 130,
+          "maxDpi": 300
+        },
+        "supportedOrientations": [
+          "portrait",
+          "landscape"
+        ],
+        "editMode": "SIMPLE",
+        "pageCount": 1,
+        "bleedSize": 0.0
+      }
+    },
+    {
+      "id": "framed_canvas_16x20",
+      "labels": {
+        "name": "Framed Canvas 16x20",
+        "shortName": "16x20",
+        "size": ""
+      },
+      "price": {
+        "currency": "USD",
+        "tiers": [
+          {
+            "from": 1,
+            "unitPrice": 149.99
+          }
+        ]
+      },
+      "specs": {
+        "size": {
+          "min": 16.0,
+          "max": 20.0
+        },
+        "borders": {
+          "inner": {
+            "minStart": 0.0,
+            "minEnd": 0.0,
+            "maxStart": 0.0,
+            "maxEnd": 0.0
+          },
+          "outer": {
+            "minStart": 1.75,
+            "minEnd": 1.75,
+            "maxStart": 1.75,
+            "maxEnd": 1.75
+          }
+        },
+        "dpi": {
+          "minDpi": 96,
+          "maxDpi": 200
+        },
+        "supportedOrientations": [
+          "portrait",
+          "landscape"
+        ],
+        "editMode": "SIMPLE",
+        "pageCount": 1,
+        "bleedSize": 0.0
+      }
+    },
+    {
+      "id": "framed_canvas_8x10",
+      "labels": {
+        "name": "Framed Canvas 8x10",
+        "shortName": "8x10",
+        "size": ""
+      },
+      "price": {
+        "currency": "USD",
+        "tiers": [
+          {
+            "from": 1,
+            "unitPrice": 79.99
+          }
+        ]
+      },
+      "specs": {
+        "size": {
+          "min": 8.0,
+          "max": 10.0
+        },
+        "borders": {
+          "inner": {
+            "minStart": 0.0,
+            "minEnd": 0.0,
+            "maxStart": 0.0,
+            "maxEnd": 0.0
+          },
+          "outer": {
+            "minStart": 1.75,
+            "minEnd": 1.75,
+            "maxStart": 1.75,
+            "maxEnd": 1.75
+          }
+        },
+        "dpi": {
+          "minDpi": 130,
+          "maxDpi": 300
+        },
+        "supportedOrientations": [
+          "portrait",
+          "landscape"
+        ],
+        "editMode": "SIMPLE",
+        "pageCount": 1,
+        "bleedSize": 0.0
+      },
+      "relatedSquareProductId": "framed_canvas_12x12"
+    },
+    {
+      "id": "framed_magnet_4x4",
+      "labels": {
+        "name": "Framed Magnet 4x4",
+        "shortName": "4x4"
+      },
+      "price": {
+        "currency": "USD",
+        "tiers": [
+          {
+            "from": 1,
+            "unitPrice": 9.99
+          }
+        ]
+      },
+      "specs": {
+        "size": {
+          "min": 4.0,
+          "max": 4.0
+        },
+        "dpi": {
+          "minDpi": 130,
+          "maxDpi": 300
+        },
+        "supportedOrientations": [
+          "portrait",
+          "landscape"
+        ],
+        "editMode": "SIMPLE",
+        "pageCount": 1,
+        "bleedSize": 0.098
+      }
+    },
+    {
+      "id": "framed_magnet_4x6",
+      "labels": {
+        "name": "Framed Magnet 4x6",
+        "shortName": "4x6"
+      },
+      "price": {
+        "currency": "USD",
+        "tiers": [
+          {
+            "from": 1,
+            "unitPrice": 9.99
+          }
+        ]
+      },
+      "specs": {
+        "size": {
+          "min": 4.0,
+          "max": 6.0
+        },
+        "dpi": {
+          "minDpi": 130,
+          "maxDpi": 300
+        },
+        "supportedOrientations": [
+          "portrait",
+          "landscape"
+        ],
+        "editMode": "SIMPLE",
+        "pageCount": 1,
+        "bleedSize": 0.098
+      },
+      "relatedSquareProductId": "framed_magnet_4x4"
+    },
+    {
+      "id": "metal_panel_11x14",
+      "labels": {
+        "name": "Metal Panel 11x14",
+        "shortName": "Metal 11x14",
+        "size": ""
+      },
+      "price": {
+        "currency": "USD",
+        "tiers": [
+          {
+            "from": 1,
+            "unitPrice": 89.99
+          }
+        ]
+      },
+      "specs": {
+        "size": {
+          "min": 11.0,
+          "max": 14.0
+        },
+        "dpi": {
+          "minDpi": 130,
+          "maxDpi": 300
+        },
+        "supportedOrientations": [
+          "portrait",
+          "landscape"
+        ],
+        "editMode": "SIMPLE",
+        "pageCount": 1,
+        "bleedSize": 0.25
+      }
+    },
+    {
+      "id": "mouse_pad_9x7.75",
+      "labels": {
+        "name": "Mouse Pad 9x7.75",
+        "shortName": "9x7.75"
+      },
+      "price": {
+        "currency": "USD",
+        "tiers": [
+          {
+            "from": 1,
+            "unitPrice": 29.99
+          }
+        ]
+      },
+      "specs": {
+        "size": {
+          "min": 7.75,
+          "max": 9.0
+        },
+        "dpi": {
+          "minDpi": 130,
+          "maxDpi": 300
+        },
+        "supportedOrientations": [
+          "portrait",
+          "landscape"
+        ],
+        "editMode": "SIMPLE",
+        "pageCount": 1,
+        "bleedSize": 0.125
+      }
+    },
+    {
+      "id": "poster_11x14",
+      "labels": {
+        "name": "Poster 11x14",
+        "shortName": "11x14"
+      },
+      "price": {
+        "currency": "USD",
+        "tiers": [
+          {
+            "from": 1,
+            "unitPrice": 19.99
+          }
+        ]
+      },
+      "specs": {
+        "size": {
+          "min": 11.0,
+          "max": 14.0
+        },
+        "dpi": {
+          "minDpi": 130,
+          "maxDpi": 300
+        },
+        "supportedOrientations": [
+          "portrait",
+          "landscape"
+        ],
+        "augmentedReality": {
+          "enabled": false
+        },
+        "editMode": "SIMPLE",
+        "pageCount": 1,
+        "bleedSize": 0.0,
+        "variantInfo": {
+          "id": "poster",
+          "type": "posterStandard"
+        }
+      }
+    },
+    {
+      "id": "poster_16x20",
+      "labels": {
+        "name": "Poster 16x20",
+        "shortName": "16x20"
+      },
+      "price": {
+        "currency": "USD",
+        "tiers": [
+          {
+            "from": 1,
+            "unitPrice": 26.99
+          }
+        ]
+      },
+      "specs": {
+        "size": {
+          "min": 16.0,
+          "max": 20.0
+        },
+        "dpi": {
+          "minDpi": 120,
+          "maxDpi": 250
+        },
+        "supportedOrientations": [
+          "portrait",
+          "landscape"
+        ],
+        "augmentedReality": {
+          "enabled": false
+        },
+        "editMode": "SIMPLE",
+        "pageCount": 1,
+        "bleedSize": 0.0,
+        "variantInfo": {
+          "id": "poster",
+          "type": "posterStandard"
+        }
+      }
+    },
+    {
+      "id": "poster_20x30",
+      "labels": {
+        "name": "Poster 20x30",
+        "shortName": "20x30"
+      },
+      "price": {
+        "currency": "USD",
+        "tiers": [
+          {
+            "from": 1,
+            "unitPrice": 33.99
+          }
+        ]
+      },
+      "specs": {
+        "size": {
+          "min": 20.0,
+          "max": 30.0
+        },
+        "dpi": {
+          "minDpi": 80,
+          "maxDpi": 175
+        },
+        "supportedOrientations": [
+          "portrait",
+          "landscape"
+        ],
+        "augmentedReality": {
+          "enabled": false
+        },
+        "editMode": "SIMPLE",
+        "pageCount": 1,
+        "bleedSize": 0.0,
+        "variantInfo": {
+          "id": "poster",
+          "type": "posterStandard"
+        }
+      }
+    },
+    {
+      "id": "poster_24x36",
+      "labels": {
+        "name": "Poster 24x36",
+        "shortName": "24x36"
+      },
+      "price": {
+        "currency": "USD",
+        "tiers": [
+          {
+            "from": 1,
+            "unitPrice": 39.99
+          }
+        ]
+      },
+      "specs": {
+        "size": {
+          "min": 24.0,
+          "max": 36.0
+        },
+        "dpi": {
+          "minDpi": 72,
+          "maxDpi": 150
+        },
+        "supportedOrientations": [
+          "portrait",
+          "landscape"
+        ],
+        "augmentedReality": {
+          "enabled": false
+        },
+        "editMode": "SIMPLE",
+        "pageCount": 1,
+        "bleedSize": 0.25,
+        "variantInfo": {
+          "id": "poster",
+          "type": "posterStandard"
+        }
+      }
+    },
+    {
+      "id": "print_2x3",
+      "labels": {
+        "name": "Wallet Print 2x3",
+        "shortName": "Wallet 2x3 (set of 4)",
+        "size": ""
+      },
+      "price": {
+        "currency": "USD",
+        "tiers": [
+          {
+            "from": 1,
+            "unitPrice": 1.49
+          }
+        ]
+      },
+      "specs": {
+        "size": {
+          "min": 2.0,
+          "max": 3.0
+        },
+        "dpi": {
+          "minDpi": 130,
+          "maxDpi": 300
+        },
+        "repeatHorizontal": 2,
+        "repeatVertical": 2,
+        "supportedOrientations": [
+          "portrait",
+          "landscape"
+        ],
+        "editMode": "SIMPLE",
+        "pageCount": 1,
+        "bleedSize": 0.098
+      }
+    },
+    {
+      "id": "print_4x4",
+      "labels": {
+        "name": "Print 4x4",
+        "shortName": "4x4",
+        "size": ""
+      },
+      "price": {
+        "currency": "USD",
+        "tiers": [
+          {
+            "from": 1,
+            "unitPrice": 0.79
+          }
+        ]
+      },
+      "specs": {
+        "size": {
+          "min": 4.0,
+          "max": 4.0
+        },
+        "dpi": {
+          "minDpi": 130,
+          "maxDpi": 300
+        },
+        "supportedOrientations": [
+          "portrait",
+          "landscape"
+        ],
+        "editMode": "SIMPLE",
+        "pageCount": 1,
+        "bleedSize": 0.098
+      }
+    },
+    {
+      "id": "print_4x5.3",
+      "labels": {
+        "name": "Print 4x5.3",
+        "shortName": "4x5.3",
+        "size": ""
+      },
+      "price": {
+        "currency": "USD",
+        "tiers": [
+          {
+            "from": 1,
+            "unitPrice": 0.79
+          }
+        ]
+      },
+      "specs": {
+        "size": {
+          "min": 4.0,
+          "max": 5.3
+        },
+        "dpi": {
+          "minDpi": 130,
+          "maxDpi": 300
+        },
+        "supportedOrientations": [
+          "portrait",
+          "landscape"
+        ],
+        "editMode": "SIMPLE",
+        "pageCount": 1,
+        "bleedSize": 0.098
+      }
+    },
+    {
+      "id": "print_4x6",
+      "labels": {
+        "name": "Print 4x6",
+        "shortName": "4x6",
+        "size": ""
+      },
+      "price": {
+        "currency": "USD",
+        "tiers": [
+          {
+            "from": 1,
+            "to": 9,
+            "unitPrice": 1.49
+          },
+          {
+            "from": 10,
+            "to": 49,
+            "unitPrice": 0.99
+          },
+          {
+            "from": 50,
+            "to": 99,
+            "unitPrice": 0.79
+          },
+          {
+            "from": 100,
+            "unitPrice": 0.69
+          }
+        ]
+      },
+      "specs": {
+        "size": {
+          "min": 4.0,
+          "max": 6.0
+        },
+        "dpi": {
+          "minDpi": 130,
+          "maxDpi": 300
+        },
+        "supportedOrientations": [
+          "portrait",
+          "landscape"
+        ],
+        "editMode": "SIMPLE",
+        "pageCount": 1,
+        "bleedSize": 0.098
+      }
+    },
+    {
+      "id": "print_5x7",
+      "labels": {
+        "name": "Print 5x7",
+        "shortName": "5x7",
+        "size": ""
+      },
+      "price": {
+        "currency": "USD",
+        "tiers": [
+          {
+            "from": 1,
+            "unitPrice": 4.99
+          }
+        ]
+      },
+      "specs": {
+        "size": {
+          "min": 5.0,
+          "max": 7.0
+        },
+        "dpi": {
+          "minDpi": 130,
+          "maxDpi": 300
+        },
+        "supportedOrientations": [
+          "portrait",
+          "landscape"
+        ],
+        "editMode": "SIMPLE",
+        "pageCount": 1,
+        "bleedSize": 0.098
+      }
+    },
+    {
+      "id": "print_8x10",
+      "labels": {
+        "name": "Print 8x10",
+        "shortName": "8x10",
+        "size": ""
+      },
+      "price": {
+        "currency": "USD",
+        "tiers": [
+          {
+            "from": 1,
+            "unitPrice": 6.99
+          }
+        ]
+      },
+      "specs": {
+        "size": {
+          "min": 8.0,
+          "max": 10.0
+        },
+        "dpi": {
+          "minDpi": 130,
+          "maxDpi": 300
+        },
+        "supportedOrientations": [
+          "portrait",
+          "landscape"
+        ],
+        "editMode": "SIMPLE",
+        "pageCount": 1,
+        "bleedSize": 0.098
+      },
+      "relatedSquareProductId": "print_8x8"
+    },
+    {
+      "id": "print_8x8",
+      "labels": {
+        "name": "Print 8x8",
+        "shortName": "8x8",
+        "size": ""
+      },
+      "price": {
+        "currency": "USD",
+        "tiers": [
+          {
+            "from": 1,
+            "unitPrice": 6.99
+          }
+        ]
+      },
+      "specs": {
+        "size": {
+          "min": 8.0,
+          "max": 8.0
+        },
+        "dpi": {
+          "minDpi": 130,
+          "maxDpi": 300
+        },
+        "supportedOrientations": [
+          "portrait",
+          "landscape"
+        ],
+        "editMode": "SIMPLE",
+        "pageCount": 1,
+        "bleedSize": 0.098
+      }
+    },
+    {
+      "id": "retro_print_4x5.3",
+      "labels": {
+        "name": "Retro Print 4x5.3",
+        "shortName": "Retro Print 4x5.3"
+      },
+      "price": {
+        "currency": "USD",
+        "tiers": [
+          {
+            "from": 1,
+            "unitPrice": 0.79
+          }
+        ]
+      },
+      "specs": {
+        "size": {
+          "min": 4.0,
+          "max": 5.3
+        },
+        "dpi": {
+          "minDpi": 130,
+          "maxDpi": 300
+        },
+        "supportedOrientations": [
+          "portrait"
+        ],
+        "editMode": "SIMPLE",
+        "pageCount": 1,
+        "bleedSize": 0.098
+      }
+    },
+    {
+      "id": "retro_print_4x6",
+      "labels": {
+        "name": "Retro Print 4x6",
+        "shortName": "Retro Print 4x6",
+        "size": ""
+      },
+      "price": {
+        "currency": "USD",
+        "tiers": [
+          {
+            "from": 1,
+            "unitPrice": 0.99
+          }
+        ]
+      },
+      "specs": {
+        "size": {
+          "min": 4.0,
+          "max": 6.0
+        },
+        "dpi": {
+          "minDpi": 130,
+          "maxDpi": 300
+        },
+        "supportedOrientations": [
+          "portrait"
+        ],
+        "editMode": "SIMPLE",
+        "pageCount": 1,
+        "bleedSize": 0.098
+      }
+    },
+    {
+      "id": "wood_panel_5x7",
+      "labels": {
+        "name": "Wood Panel 5x7",
+        "shortName": "Wood 5x7",
+        "size": ""
+      },
+      "price": {
+        "currency": "USD",
+        "tiers": [
+          {
+            "from": 1,
+            "unitPrice": 29.99
+          }
+        ]
+      },
+      "specs": {
+        "size": {
+          "min": 5.0,
+          "max": 7.0
+        },
+        "dpi": {
+          "minDpi": 130,
+          "maxDpi": 300
+        },
+        "supportedOrientations": [
+          "portrait",
+          "landscape"
+        ],
+        "editMode": "SIMPLE",
+        "pageCount": 1,
+        "bleedSize": 0.098
+      }
+    },
+    {
+      "id": "wood_panel_8x10",
+      "labels": {
+        "name": "Wood Panel 8x10",
+        "shortName": "Wood 8x10",
+        "size": ""
+      },
+      "price": {
+        "currency": "USD",
+        "tiers": [
+          {
+            "from": 1,
+            "unitPrice": 44.99
+          }
+        ]
+      },
+      "specs": {
+        "size": {
+          "min": 8.0,
+          "max": 10.0
+        },
+        "dpi": {
+          "minDpi": 130,
+          "maxDpi": 300
+        },
+        "supportedOrientations": [
+          "portrait",
+          "landscape"
+        ],
+        "editMode": "SIMPLE",
+        "pageCount": 1,
+        "bleedSize": 0.098
+      }
+    },
+    {
+      "id": "photobook_hardcover_8x8",
+      "labels": {
+        "name": "Photobook Hardcover 8x8",
+        "shortName": "8x8",
+        "size": ""
+      },
+      "price": {
+        "currency": "USD",
+        "tiers": [
+          {
+            "from": 1,
+            "unitPrice": 29.99
+          }
+        ]
+      },
+      "specs": {
+        "size": {
+          "min": 8.0,
+          "max": 8.0
+        },
+        "dpi": {
+          "minDpi": 200,
+          "maxDpi": 300
+        },
+        "supportedOrientations": [
+          "portrait",
+          "landscape",
+          "square"
+        ],
+        "editMode": "COMPOSITION",
+        "pageCount": 20,
+        "bleedSize": 0.125
+      }
+    },
+    {
+      "id": "photobook_hardcover_8.5x11",
+      "labels": {
+        "name": "Photobook Hardcover 8.5x11",
+        "shortName": "8.5x11",
+        "size": ""
+      },
+      "price": {
+        "currency": "USD",
+        "tiers": [
+          {
+            "from": 1,
+            "unitPrice": 39.99
+          }
+        ]
+      },
+      "specs": {
+        "size": {
+          "min": 8.5,
+          "max": 11.0
+        },
+        "dpi": {
+          "minDpi": 200,
+          "maxDpi": 300
+        },
+        "supportedOrientations": [
+          "portrait",
+          "landscape"
+        ],
+        "editMode": "COMPOSITION",
+        "pageCount": 20,
+        "bleedSize": 0.125
+      }
+    }
+  ],
+  "groups": [
+    {
+      "id": "print",
+      "default": true,
+      "labels": {
+        "name": "Prints"
+      },
+      "products": [
+        {
+          "id": "print_4x6",
+          "default": true,
+          "labels": {
+            "tag": "Most Popular"
+          },
+          "projectionUrl": "https://storage.googleapis.com/picta-prd-remoteconfig-images/calamar-web/Proj_Print_4x6.webp"
+        },
+        {
+          "id": "retro_print_4x6",
+          "default": false,
+          "labels": {
+            "tag": "New"
+          },
+          "projectionUrl": "https://storage.googleapis.com/picta-prd-remoteconfig-images/calamar-web/Proj_RetroPrint_4x6_V2.webp"
+        },
+        {
+          "id": "print_5x7",
+          "default": false,
+          "projectionUrl": "https://storage.googleapis.com/picta-prd-remoteconfig-images/calamar-web/Proj_Print_5x7.webp"
+        },
+        {
+          "id": "print_4x4",
+          "default": false,
+          "projectionUrl": "https://storage.googleapis.com/picta-prd-remoteconfig-images/calamar-web/Proj_Print_4x4.webp"
+        },
+        {
+          "id": "print_8x10",
+          "default": false,
+          "projectionUrl": "https://storage.googleapis.com/picta-prd-remoteconfig-images/calamar-web/Proj_Print_8x10.webp"
+        },
+        {
+          "id": "print_2x3",
+          "default": false,
+          "projectionUrl": "https://storage.googleapis.com/picta-prd-remoteconfig-images/calamar-web/Proj_Print_2x3.webp"
+        },
+        {
+          "id": "print_4x5.3",
+          "default": false,
+          "labels": {
+            "tag": "True Digital"
+          },
+          "projectionUrl": "https://storage.googleapis.com/picta-prd-remoteconfig-images/calamar-web/Proj_Print_4x5.3.webp"
+        },
+        {
+          "id": "print_8x8",
+          "default": false,
+          "projectionUrl": "https://storage.googleapis.com/picta-prd-remoteconfig-images/calamar-web/Proj_Print_8x8.webp"
+        }
+      ],
+      "projectionUrl": "https://storage.googleapis.com/picta-prd-remoteconfig-images/calamar-web/print.webp"
+    },
+    {
+      "id": "canvas",
+      "default": false,
+      "labels": {
+        "name": "Canvases"
+      },
+      "products": [
+        {
+          "id": "canvas_8x10",
+          "default": false,
+          "projectionUrl": "https://storage.googleapis.com/picta-prd-remoteconfig-images/calamar-web/Proj_Canvas_8x10.webp"
+        },
+        {
+          "id": "canvas_11x14",
+          "default": true,
+          "projectionUrl": "https://storage.googleapis.com/picta-prd-remoteconfig-images/calamar-web/Proj_Canvas_11x14.webp"
+        },
+        {
+          "id": "canvas_12x12",
+          "default": false,
+          "projectionUrl": "https://storage.googleapis.com/picta-prd-remoteconfig-images/calamar-web/Proj_Canvas_12x12.webp"
+        },
+        {
+          "id": "canvas_16x20",
+          "default": false,
+          "projectionUrl": "https://storage.googleapis.com/picta-prd-remoteconfig-images/calamar-web/Proj_Canvas_16x20.webp"
+        }
+      ],
+      "projectionUrl": "https://storage.googleapis.com/picta-prd-remoteconfig-images/calamar-web/canvas.webp"
+    },
+    {
+      "id": "framed-canvas",
+      "default": false,
+      "labels": {
+        "name": "Framed Canvases"
+      },
+      "products": [
+        {
+          "id": "framed_canvas_8x10",
+          "default": false,
+          "projectionUrl": "https://storage.googleapis.com/picta-prd-remoteconfig-images/calamar-web/Proj_Framed_Canvas_8x10.webp"
+        },
+        {
+          "id": "framed_canvas_11x14",
+          "default": true,
+          "projectionUrl": "https://storage.googleapis.com/picta-prd-remoteconfig-images/calamar-web/Proj_Framed_Canvas_11x14.webp"
+        },
+        {
+          "id": "framed_canvas_12x12",
+          "default": false,
+          "projectionUrl": "https://storage.googleapis.com/picta-prd-remoteconfig-images/calamar-web/Proj_Framed_Canvas_12x12.webp"
+        },
+        {
+          "id": "framed_canvas_16x20",
+          "default": false,
+          "projectionUrl": "https://storage.googleapis.com/picta-prd-remoteconfig-images/calamar-web/Proj_Framed_Canvas_16x20.webp"
+        }
+      ],
+      "projectionUrl": "https://storage.googleapis.com/picta-prd-remoteconfig-images/calamar-web/framed_canvas.webp"
+    },
+    {
+      "id": "poster",
+      "default": false,
+      "labels": {
+        "name": "Posters"
+      },
+      "products": [
+        {
+          "id": "poster_11x14",
+          "default": true,
+          "projectionUrl": "https://storage.googleapis.com/picta-prd-remoteconfig-images/calamar-web/Proj_Poster_11x14.webp"
+        },
+        {
+          "id": "poster_16x20",
+          "default": false,
+          "projectionUrl": "https://storage.googleapis.com/picta-prd-remoteconfig-images/calamar-web/Proj_Poster_16x20.webp"
+        },
+        {
+          "id": "poster_20x30",
+          "default": false,
+          "projectionUrl": "https://storage.googleapis.com/picta-prd-remoteconfig-images/calamar-web/Proj_Poster_20x30.webp"
+        },
+        {
+          "id": "poster_24x36",
+          "default": false,
+          "projectionUrl": "https://storage.googleapis.com/picta-prd-remoteconfig-images/calamar-web/Proj_Poster_24x36.webp"
+        }
+      ],
+      "projectionUrl": "https://storage.googleapis.com/picta-prd-remoteconfig-images/calamar-web/poster.webp"
+    },
+    {
+      "id": "adhesive-posters",
+      "default": false,
+      "labels": {
+        "name": "Adhesive Posters"
+      },
+      "products": [
+        {
+          "id": "adhesive_poster_11x14",
+          "default": true,
+          "projectionUrl": "https://storage.googleapis.com/picta-prd-remoteconfig-images/calamar-web/adhesive_poster_11x14.webp"
+        },
+        {
+          "id": "adhesive_poster_16x20",
+          "default": false,
+          "projectionUrl": "https://storage.googleapis.com/picta-prd-remoteconfig-images/calamar-web/adhesive_poster_16x20.webp"
+        },
+        {
+          "id": "adhesive_poster_20x30",
+          "default": false,
+          "projectionUrl": "https://storage.googleapis.com/picta-prd-remoteconfig-images/calamar-web/adhesive_poster_20x30.webp"
+        },
+        {
+          "id": "adhesive_poster_24x36",
+          "default": false,
+          "projectionUrl": "https://storage.googleapis.com/picta-prd-remoteconfig-images/calamar-web/adhesive_poster_24x36.webp"
+        }
+      ],
+      "projectionUrl": "https://storage.googleapis.com/picta-prd-remoteconfig-images/calamar-web/adhesive-poster.webp"
+    },
+    {
+      "id": "magnets",
+      "default": false,
+      "labels": {
+        "name": "Magnets"
+      },
+      "products": [
+        {
+          "id": "framed_magnet_4x4",
+          "default": false,
+          "projectionUrl": "https://storage.googleapis.com/picta-prd-remoteconfig-images/calamar-web/Proj_Magnet_4x4.webp"
+        },
+        {
+          "id": "framed_magnet_4x6",
+          "default": true,
+          "projectionUrl": "https://storage.googleapis.com/picta-prd-remoteconfig-images/calamar-web/Proj_Magnet_4x6.webp"
+        }
+      ],
+      "projectionUrl": "https://storage.googleapis.com/picta-prd-remoteconfig-images/calamar-web/magnet.webp"
+    },
+    {
+      "id": "panels",
+      "default": false,
+      "labels": {
+        "name": "Panels"
+      },
+      "products": [
+        {
+          "id": "metal_panel_11x14",
+          "default": true,
+          "projectionUrl": "https://storage.googleapis.com/picta-prd-remoteconfig-images/calamar-web/Proj_Metal_Panel_11x14.webp"
+        },
+        {
+          "id": "wood_panel_5x7",
+          "default": false,
+          "projectionUrl": "https://storage.googleapis.com/picta-prd-remoteconfig-images/calamar-web/Proj_Wood_Panel_5x7.webp"
+        },
+        {
+          "id": "wood_panel_8x10",
+          "default": false,
+          "projectionUrl": "https://storage.googleapis.com/picta-prd-remoteconfig-images/calamar-web/Proj_Wood_Panel_8x10.webp"
+        },
+        {
+          "id": "bamboo_panel_8x10",
+          "default": false,
+          "projectionUrl": "https://storage.googleapis.com/picta-prd-remoteconfig-images/calamar-web/Proj_Bamboo_8x10.webp"
+        }
+      ],
+      "projectionUrl": "https://storage.googleapis.com/picta-prd-remoteconfig-images/calamar-web/metal_panel.webp"
+    },
+    {
+      "id": "board-prints",
+      "default": false,
+      "labels": {
+        "name": "Board Prints"
+      },
+      "products": [
+        {
+          "id": "board_print_11x14",
+          "default": true,
+          "projectionUrl": "https://storage.googleapis.com/picta-prd-remoteconfig-images/calamar-web/board_print_11x14.webp"
+        },
+        {
+          "id": "board_print_16x20",
+          "default": false,
+          "projectionUrl": "https://storage.googleapis.com/picta-prd-remoteconfig-images/calamar-web/board_print_16x20.webp"
+        },
+        {
+          "id": "board_print_20x30",
+          "default": false,
+          "projectionUrl": "https://storage.googleapis.com/picta-prd-remoteconfig-images/calamar-web/board_print_20x30.webp"
+        }
+      ],
+      "projectionUrl": "https://storage.googleapis.com/picta-prd-remoteconfig-images/calamar-web/board-print.webp"
+    },
+    {
+      "id": "acrylic-panels",
+      "default": false,
+      "labels": {
+        "name": "Acrylic Blocks"
+      },
+      "products": [
+        {
+          "id": "acrylic_panel_2x2",
+          "default": true,
+          "projectionUrl": "https://storage.googleapis.com/picta-prd-remoteconfig-images/calamar-web/acrylic_2x2.webp"
+        }
+      ],
+      "projectionUrl": "https://storage.googleapis.com/picta-prd-remoteconfig-images/calamar-web/acrylic.webp"
+    },
+    {
+      "id": "mouse-pads",
+      "default": false,
+      "labels": {
+        "name": "Mouse Pads"
+      },
+      "products": [
+        {
+          "id": "mouse_pad_9x7.75",
+          "default": true,
+          "projectionUrl": "https://storage.googleapis.com/picta-prd-remoteconfig-images/calamar-web/mousepad_9x7.webp"
+        }
+      ],
+      "projectionUrl": "https://storage.googleapis.com/picta-prd-remoteconfig-images/calamar-web/mousepad.webp"
+    },
+    {
+      "id": "wallet",
+      "default": false,
+      "labels": {
+        "name": "Wallet Prints"
+      },
+      "products": [
+        {
+          "id": "print_2x3",
+          "default": true,
+          "projectionUrl": "https://storage.googleapis.com/picta-prd-remoteconfig-images/calamar-web/Proj_Print_2x3.webp"
+        }
+      ],
+      "projectionUrl": "https://storage.googleapis.com/picta-prd-remoteconfig-images/calamar-web/wallet.webp"
+    }
+  ],
+  "advancedGroups": [
+    {
+      "id": "card",
+      "default": true,
+      "labels": {
+        "name": "Card"
+      },
+      "products": [
+        {
+          "id": "doublesided_standard_flat_card_5x7_bundle_2",
+          "default": false,
+          "projectionUrl": "https://storage.googleapis.com/picta-prd-remoteconfig-images/calamar-web/Proj_FlatCard_5x7.jpg"
+        },
+        {
+          "id": "doublesided_standard_flat_card_5x7_bundle_6",
+          "default": false,
+          "projectionUrl": "https://storage.googleapis.com/picta-prd-remoteconfig-images/calamar-web/Proj_FlatCard_5x7.jpg"
+        },
+        {
+          "id": "doublesided_standard_flat_card_5x7_bundle_10",
+          "default": false,
+          "projectionUrl": "https://storage.googleapis.com/picta-prd-remoteconfig-images/calamar-web/Proj_FlatCard_5x7.jpg"
+        },
+        {
+          "id": "doublesided_standard_flat_card_5x7_bundle_20",
+          "default": true,
+          "projectionUrl": "https://storage.googleapis.com/picta-prd-remoteconfig-images/calamar-web/Proj_FlatCard_5x7.jpg"
+        },
+        {
+          "id": "doublesided_premium_flat_card_5x7_bundle_2",
+          "default": false,
+          "projectionUrl": "https://storage.googleapis.com/picta-prd-remoteconfig-images/calamar-web/Proj_FlatCard_5x7.jpg"
+        },
+        {
+          "id": "doublesided_premium_flat_card_5x7_bundle_6",
+          "default": false,
+          "projectionUrl": "https://storage.googleapis.com/picta-prd-remoteconfig-images/calamar-web/Proj_FlatCard_5x7.jpg"
+        },
+        {
+          "id": "doublesided_premium_flat_card_5x7_bundle_10",
+          "default": false,
+          "projectionUrl": "https://storage.googleapis.com/picta-prd-remoteconfig-images/calamar-web/Proj_FlatCard_5x7.jpg"
+        },
+        {
+          "id": "doublesided_premium_flat_card_5x7_bundle_20",
+          "default": true,
+          "projectionUrl": "https://storage.googleapis.com/picta-prd-remoteconfig-images/calamar-web/Proj_FlatCard_5x7.jpg"
+        },
+        {
+          "id": "folded_standard_card_5x7",
+          "default": true,
+          "projectionUrl": "https://storage.googleapis.com/picta-prd-remoteconfig-images/calamar-web/Proj_FlatCard_5x7.jpg"
+        },
+        {
+          "id": "folded_premium_card_5x7",
+          "default": true,
+          "projectionUrl": "https://storage.googleapis.com/picta-prd-remoteconfig-images/calamar-web/Proj_FlatCard_5x7.jpg"
+        }
+      ],
+      "projectionUrl": "https://storage.googleapis.com/picta-prd-remoteconfig-images/calamar-ios/card.jpg"
+    }
+  ]
+}

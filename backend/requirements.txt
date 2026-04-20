@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+sqlite-vec
+sentence-transformers
+ollama
+pydantic
+python-dotenv
+httpx
+
+# dev
+pytest
+pytest-asyncio

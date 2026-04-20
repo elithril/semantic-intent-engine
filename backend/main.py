@@ -50,7 +50,7 @@ app = FastAPI(title="POC RAG search", version="0.2.0")
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:1234"],
+    allow_origins=["http://localhost:1234", "http://localhost:3000"],
     allow_credentials=False,
     allow_methods=["*"],
     allow_headers=["*"],
